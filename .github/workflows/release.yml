@@ -2,7 +2,7 @@ name: Release to App Store
 on:
   workflow_dispatch:
   push:
-    branches: [master]
+    branches: [main, master]
 jobs:
   build:
     runs-on: macos-15
